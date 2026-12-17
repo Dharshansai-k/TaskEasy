@@ -1,6 +1,6 @@
-# TaskFlow
+# TaskEasy
 
-TaskFlow is a full-stack task management application built with React and the MERN stack. It allows users to register and sign in, manage their personal tasks, filter tasks, update task status, view dashboard statistics, and work with a responsive interface.
+TaskEasy is a full-stack task management application built with React and the MERN stack. It allows users to register and sign in, manage their personal tasks, filter tasks, update task status, view dashboard statistics, and work with a responsive interface.
 
 ## Features and Functionality
 
@@ -12,14 +12,13 @@ TaskFlow is a full-stack task management application built with React and the ME
 - Search tasks by title or description
 - Dashboard totals and task-status chart
 - User-owned task access so users cannot manage another user's tasks
-- Responsive desktop and mobile navigation
 - Server-side request validation and centralized error handling
 
 ## Technologies Used
 
 ### Frontend
 
-- React 18
+- React
 - Vite
 - React Router
 - Axios
@@ -38,8 +37,7 @@ TaskFlow is a full-stack task management application built with React and the ME
 - express-validator
 - Helmet
 - CORS
-- dotenv
-
+  
 ### Development and Testing
 
 - npm workspaces
@@ -49,7 +47,7 @@ TaskFlow is a full-stack task management application built with React and the ME
 
 ## Application Architecture
 
-TaskFlow uses a client-server architecture:
+TaskEasy uses a client-server architecture:
 
 ```mermaid
 flowchart LR
@@ -97,7 +95,7 @@ For more detail, see [docs/architecture.md](docs/architecture.md).
 
 ```powershell
 git clone <repository-url>
-cd Figg_Cloud
+cd TaskEasy
 ```
 
 ### 2. Install dependencies
@@ -236,25 +234,25 @@ The following screenshots show the main TaskFlow application screens.
 
 The dashboard displays task totals, status statistics, task progress, and recent tasks.
 
-![TaskFlow dashboard](Media/Dashboard.png)
+![TaskEasy dashboard](Media/Dashboard.png)
 
 ### All Tasks
 
 The task list supports search, status filtering, priority filtering, and task status updates.
 
-![TaskFlow task list](Media/Tasks.png)
+![TaskEasy task list](Media/Tasks.png)
 
 ### Sign In
 
 The authentication screen provides email and password sign-in for existing users.
 
-![TaskFlow sign-in screen](Media/signup.png)
+![TaskEasy sign-in screen](Media/signup.png)
 
 ### Create Task
 
 The task form allows users to enter a task name, description, priority, status, and due date.
 
-![TaskFlow create-task screen](Media/create_Task.png)
+![TaskEasy create-task screen](Media/create_Task.png)
 
 ## Screenshot Paths
 
