@@ -1,10 +1,10 @@
-# TaskFlow architecture
+# TaskEasy architecture
 
-TaskFlow uses a React single-page application and an Express REST API. MongoDB stores users and tasks through Mongoose.
+TaskEasy uses a React single-page application and an Express REST API. MongoDB stores users and tasks through Mongoose.
 
 ```mermaid
 flowchart TD
-    A[User opens TaskFlow] --> B{Authenticated?}
+    A[User opens TaskEasy] --> B{Authenticated?}
     B -->|No| C[Register / Login]
     C --> D[JWT Authentication]
     B -->|Yes| E[Dashboard]
