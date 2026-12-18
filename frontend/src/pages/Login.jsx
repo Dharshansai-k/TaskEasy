@@ -31,7 +31,7 @@ export default function Login() {
   return (
     <main className="auth-page">
       <section className="auth-brand-panel">
-        <Link to="/login" className="auth-brand"><span className="brand-mark">T</span>taskflow</Link>
+        <Link to="/login" className="auth-brand"><span className="brand-mark">T</span>TaskEasy</Link>
         <div className="auth-message">
           <span className="eyebrow">A LITTLE MORE FOCUS</span>
           <h1>Make room for<br />great work.</h1>
@@ -43,7 +43,7 @@ export default function Login() {
       <section className="auth-form-panel">
         <div className="auth-form-wrap">
           <span className="eyebrow">WELCOME BACK</span>
-          <h2>Sign in to TaskFlow</h2>
+          <h2>Sign in to TaskEasy</h2>
           <p className="auth-subtitle">Pick up right where you left off.</p>
           <form onSubmit={submit} className="auth-form">
             {error && <div className="form-error" role="alert">{error}</div>}
@@ -55,7 +55,7 @@ export default function Login() {
             </label>
             <button type="submit" className="button button-primary auth-submit" disabled={submitting}>{submitting ? 'Signing in...' : 'Sign in'} <ArrowRight size={17} /></button>
           </form>
-          <p className="auth-switch">New to TaskFlow? <Link to="/register">Create an account</Link></p>
+          <p className="auth-switch">New to TaskEasy? <Link to="/register">Create an account</Link></p>
         </div>
       </section>
     </main>

@@ -8,18 +8,18 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   const acceptSession = useCallback(({ token, user: nextUser }) => {
-    localStorage.setItem('taskflow_token', token);
+    localStorage.setItem('TaskEasy_token', token);
     setUser(nextUser);
   }, []);
 
   const logout = useCallback(() => {
-    localStorage.removeItem('taskflow_token');
+    localStorage.removeItem('TaskEasy_token');
     setUser(null);
   }, []);
 
   useEffect(() => {
     let active = true;
-    if (!localStorage.getItem('taskflow_token')) {
+    if (!localStorage.getItem('TaskEasy_token')) {
       setLoading(false);
       return () => { active = false; };
     }
@@ -30,7 +30,7 @@ export function AuthProvider({ children }) {
       })
       .catch(() => {
         if (active) {
-          localStorage.removeItem('taskflow_token');
+          localStorage.removeItem('TaskEasy_token');
           setUser(null);
         }
       })

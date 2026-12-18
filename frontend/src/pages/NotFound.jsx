@@ -7,7 +7,7 @@ export default function NotFound() {
       <span className="eyebrow">404 — PAGE NOT FOUND</span>
       <h1>This page wandered off.</h1>
       <p>Let's get you back to somewhere useful.</p>
-      <Link to="/" className="button button-primary">Back to TaskFlow</Link>
+      <Link to="/" className="button button-primary">Back to TaskEasy</Link>
     </main>
   );
 }

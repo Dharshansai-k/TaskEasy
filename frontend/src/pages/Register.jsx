@@ -30,7 +30,7 @@ export default function Register() {
   return (
     <main className="auth-page">
       <section className="auth-brand-panel">
-        <Link to="/register" className="auth-brand"><span className="brand-mark">T</span>taskflow</Link>
+        <Link to="/register" className="auth-brand"><span className="brand-mark">T</span>TaskEasy</Link>
         <div className="auth-message">
           <span className="eyebrow">YOUR SPACE TO GET THINGS DONE</span>
           <h1>Start with one<br />small step.</h1>
